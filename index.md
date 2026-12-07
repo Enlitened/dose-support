@@ -284,18 +284,3 @@ your doctor or pharmacist.
 Questions, problems or ideas: **[csergay@gmail.com](mailto:csergay@gmail.com)**.
 Say which iPhone and which version of iOS you are using, and it will be answered
 sooner.
-
-## More apps by Colin Sergay
-
-- [Japa](https://japa.life/): a mala, rosary and tasbih counter for iPhone, iPad and Apple Watch, with the words of your mantra or prayer in view.
-- [Lamp & Line](https://lampandline.app/): the complete Berean Standard Bible, free and offline, with a Psalm, a reading and a prayer each day on iPhone, iPad and Apple Watch.
-- [Vialog](https://vialog.club/): a private injection tracker for iPhone, with your schedule, records, site log, reminders and notes.
-- [Arrival Sky](https://enlitened.github.io/arrival-sky/): the stars, the Moon and the planets as they are right now from where you stand, and the sky you were born under.
-- [Sipworthy](https://sipworthy.app/app): a private coffee journal for iPhone and iPad, to rate café coffees, dial in your beans at home and find the cups worth drinking again.
-- [TrueRate](https://enlitened.github.io/truerate-support/): take-home pay after tax, GST and super for Australian contractors on iPhone, and whether a contract is worth taking.
-- [Dawn](https://enlitened.github.io/nimbus-support/): Australian weather explained for your day, on iPhone and Apple Watch.
-- [Tally](https://enlitened.github.io/tally-support/): sales, downloads, analytics and reviews for all your App Store apps at a glance, on iPhone, iPad and Mac.
-- [Dusk](https://enlitened.github.io/dusk-support/): dark mode for every website in Safari on iPhone, iPad and Mac, in colours that look designed, not inverted.
-- [ElfClean](https://elfclean.app/): a Mac cleaner for people who build with AI, finding the space AI tools, models, old node_modules and Xcode left behind.
-- [Drawing Stories](https://enlitened.github.io/drawingstories-support/): a bedtime story starring the character in your child's drawing, to read aloud together on iPhone and iPad.
-- [Little Cues](https://enlitened.github.io/little-cue-support/): a feed, sleep and nappy log for iPhone and Apple Watch, with a likely window for the next feed and sleep, and a record you can share with your partner through your own iCloud.
