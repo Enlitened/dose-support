@@ -1,18 +1,18 @@
 ---
 layout: default
 title: Support
-description: How to use Medibee, the pill reminder for iPhone, and answers to common questions.
+description: How to use Medibee, the pill reminder for iPhone, iPad and Apple Watch, and answers to common questions.
 ---
 
 # Medibee support
 
-Medibee is a pill reminder and medication tracker for iPhone. It shows what you need
+Medibee is a pill reminder and medication tracker for iPhone and iPad. It shows what you need
 to take today, reminds you when each dose is due, and keeps a record of what you
 actually took — ready for the next time somebody asks.
 
 **[Download on the App Store](https://apps.apple.com/app/id6808459989?pt=129383521&ct=medibee-site)**
 
-Everything stays on your phone. There is no account, no sign-in and no analytics.
+Everything stays on your own devices. There is no account, no sign-in and no analytics.
 Medibee is free for three medications; **Medibee, in full** is a single payment that
 adds as many medications as you need, lets you share or print the report for your
 doctor, and opens your whole journal. It is never a subscription.
@@ -20,8 +20,8 @@ doctor, and opens your whole journal. It is never a subscription.
 Medibee is also on your wrist and on your Home Screen: there is an Apple Watch app,
 and widgets for the Home Screen and the Lock Screen.
 
-**Requires iOS 26** or later, on iPhone. The watch app needs watchOS 26 on a
-paired Apple Watch.
+**Requires iOS 26 or iPadOS 26** or later, on iPhone or iPad. The watch app needs
+watchOS 26 on an Apple Watch paired with the iPhone.
 
 ## How to
 
