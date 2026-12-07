@@ -6,7 +6,7 @@ description: What Medibee stores, where it keeps it, and what it never does.
 
 # Medibee — Privacy Policy
 
-_Last updated: 27 September 2026_
+_Last updated: 30 November 2026_
 
 Medibee does not collect your data. There is no account, no analytics, no
 advertising, and no server.
@@ -22,9 +22,9 @@ are never sent anywhere.
 
 The one thing Medibee does over the internet is talk to Apple's App Store about
 **Medibee, in full**, the optional one-time purchase that lets you track more than
-three medications and share or print the doctor's report. When Medibee opens it asks
-the App Store for the current price, and when it comes back to the front it checks
-with the App Store whether the purchase has been made. That exchange is between
+three medications, share or print the doctor's report, and read your whole journal.
+When Medibee opens it asks the App Store for the current price, and when it comes
+back to the front it checks with the App Store whether the purchase has been made. That exchange is between
 your device and Apple, under Apple's privacy policy. Medibee is told only the price
 and whether the purchase has been made — it never sees your payment details, and
 nothing about you or your medications is any part of it. Medibee has no server of
@@ -33,7 +33,8 @@ its own and never contacts anyone but Apple.
 ## What Medibee does not do
 
 - No account, sign-in, or email address.
-- No analytics, crash reporting, or usage tracking.
+- No analytics, crash-reporting service, or usage tracking. Problems are noted only
+  on your device, for a report you can choose to send — see below.
 - No advertising, and no advertising identifiers.
 - No third-party SDKs of any kind.
 - No sharing or selling of anything, to anyone.
@@ -99,14 +100,16 @@ everything else. They are used to work out when those doses are due, and nowhere
 ## Widgets and Apple Watch
 
 The Home Screen and Lock Screen widgets show today's doses and let you take one
-from the widget. To do that they read and write the same local database as the
+from the widget, and the Control Center control and Siri can log, snooze or skip
+your next dose. To do that they read and write the same local database as the
 app, through a private container that only Medibee and its widgets can reach. Nothing
 leaves the device.
 
-The Apple Watch app shows today's doses and lets you take or skip each one. The
-phone sends the day's list to your watch, and the watch sends your taps back, over
+The Apple Watch app shows today's doses and lets you take, skip or snooze each one.
+The phone sends the day's list to your watch, and the watch sends your taps back, over
 the direct connection between the two devices that Apple provides. No server is
-involved, and the watch keeps only the most recent list it was sent.
+involved, and the watch keeps only the most recent list it was sent, in a private
+container on the watch that its watch face complications read from.
 
 ## Your data is yours
 
@@ -151,9 +154,22 @@ The export and the backup are free and always will be, and the export holds
 everything the report does. It is your own health record, and the way out of the
 app should never be something you have to buy.
 
+## The diagnostic report
+
+When something goes wrong — a change that could not be saved, a purchase the App
+Store could not complete, a file that could not be written — Medibee notes it in a
+small log on your device, beside the crash and hang reports iOS gathers for the
+app. Settings ▸ **Diagnostic report** shows all of it, in full. It names no
+medication, dose, note or person: it says what failed and where, which settings
+and permissions are on, and how many medications and dose records there are.
+
+The report never leaves your device by itself. It reaches the developer only if you
+choose to send it, with Share, Copy or Email, and **Delete diagnostics** removes it.
+
 ## Children
 
-Medibee is rated 4+ and collects nothing from anyone, of any age.
+Medibee is rated 9+ on the App Store (12+ in Vietnam), because it is about health.
+It collects nothing from anyone, of any age.
 
 ## Medical disclaimer
 
