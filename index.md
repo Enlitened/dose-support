@@ -35,10 +35,14 @@ watchOS 26 on an Apple Watch paired with the iPhone.
 ### Set reminders
 
 Reminders are part of each medicine's schedule. When you add or edit a medicine,
-choose the days and the times of day you take it, and Medibee reminds you at each
-one. The first time you set a schedule, iPhone asks whether Medibee may send you
-notifications — tap **Allow**. If you said no, open the iPhone **Settings** app,
-find **Medibee**, and turn **Notifications** on.
+choose the days and times. After adding your first medication, open **Today**
+to set up reminders. When your device asks about notifications, tap **Allow**.
+If you declined, tap **Open the Settings app** on the warning in **Today**
+and turn on notifications for Medibee.
+
+If Medibee reports that some reminders could not be scheduled, tap **Try again**.
+Check **Settings** in Medibee for how far ahead reminders are scheduled.
+Your device’s notification settings also affect when you see and hear alerts.
 
 A reminder can be answered without opening the app: press and hold the
 notification to mark the dose taken, or to be reminded again in ten minutes.
@@ -170,10 +174,13 @@ prescribed it — in large print, for the fridge door, a carer or a paramedic.
 2. Tap **Import from Health**.
 3. iPhone asks which medications Medibee may read. Choose the ones you want, then
    pick them from the list Medibee shows you.
+4. Tap **Next**. Medibee estimates times and amounts from recorded doses.
+   Enter missing details and check each active schedule against your instructions.
+5. Confirm each schedule, then tap **Import** to save the list and up to a year of
+   dose history. Cancelling before this step leaves your list unchanged.
 
-Medibee brings in their names, their reminder times, and the doses recorded in
-Health over the past year, so you do not have to type them again. It only ever
-reads from Health, and only when you tap that button.
+You can also start from **Import from Apple Health** on the welcome screen.
+Medibee only reads from Health when you choose to import. It never writes to Health.
 
 ### Put today's doses on your Home Screen
 
@@ -205,6 +212,8 @@ lists the day, with **Taken** or **Not yet** beside each. If a tap looks like a
 second dose, Medibee asks first. Nothing can be changed, deleted or bought there:
 set up the medicines in Medibee as usual first, and they are the same in Assistive
 Access.
+
+**[See Medibee for Assistive Access on the App Store](https://apps.apple.com/app/id6808459989?ppid=a28b3831-7be7-425a-ad8f-97dd2f9581b8&pt=129383521&ct=medibee-aa)**
 
 ### Ask Siri
 
@@ -240,7 +249,7 @@ always will be.
 2. Tap **Save a backup**, and put the file somewhere you will find it again —
    Files, or iCloud Drive.
 
-On the new iPhone, install Medibee, then open **Settings ▸ Restore from a backup**
+On the new iPhone, choose **Restore from a backup** on the welcome screen or in **Settings**
 and choose the file. Medibee asks whether to replace everything or to add only what
 is missing. Backups are free.
 

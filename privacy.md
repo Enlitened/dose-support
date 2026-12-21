@@ -6,7 +6,7 @@ description: What Medibee stores, where it keeps it, and what it never does.
 
 # Medibee — Privacy Policy
 
-_Last updated: 30 November 2026_
+_Last updated: 8 December 2026_
 
 Medibee does not collect your data. There is no account, no analytics, no
 advertising, and no server.
@@ -29,6 +29,13 @@ your device and Apple, under Apple's privacy policy. Medibee is told only the pr
 and whether the purchase has been made — it never sees your payment details, and
 nothing about you or your medications is any part of it. Medibee has no server of
 its own and never contacts anyone but Apple.
+
+On iPhone, the end of Settings shows one other app by the same developer, Vialog.
+Only if you tap it, Medibee asks the App Store for that app's page and shows it.
+That is the same kind of exchange with Apple: the App Store is told which page to
+show and that it was opened from Medibee, so the developer can see, in Apple's
+totals, how many downloads started there. Nothing about you or your medications is
+part of it.
 
 ## What Medibee does not do
 
