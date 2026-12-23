@@ -218,8 +218,8 @@ Access.
 ### Ask Siri
 
 Say "What do I take today?" or "What's next?", or tell Siri you have taken
-something. You can also say "Log my next dose", "Snooze my next dose" or "Skip my
-next dose". The same actions are in the **Shortcuts** app, so you can put them in
+something. You can also say "Log my next dose", "Snooze my next dose reminder" or
+"Skip my next dose". The same actions are in the **Shortcuts** app, so you can put them in
 a shortcut or an automation of your own.
 
 ### Make the report for your doctor
