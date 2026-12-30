@@ -6,7 +6,7 @@ description: What Medibee stores, where it keeps it, and what it never does.
 
 # Medibee — Privacy Policy
 
-_Last updated: 8 December 2026_
+_Last updated: 30 December 2026_
 
 Medibee does not collect your data. There is no account, no analytics, no
 advertising, and no server.
@@ -15,12 +15,13 @@ advertising, and no server.
 
 Everything you enter — your medications, their schedules, your supply counts, and
 the record of the doses you have taken, skipped or missed — is stored **only on
-your device**, in the app's own local database.
+your device**, in the app's own storage. So are your name, your date of birth and
+your allergies, if you choose to enter them in Settings.
 
 Medibee has no server and no analytics. Your medications, your doses and your history
 are never sent anywhere.
 
-The one thing Medibee does over the internet is talk to Apple's App Store about
+Medibee uses the internet only to talk to Apple's App Store. It does that for
 **Medibee, in full**, the optional one-time purchase that lets you track more than
 three medications, share or print the doctor's report, and read your whole journal.
 When Medibee opens it asks the App Store for the current price, and when it comes
@@ -86,17 +87,21 @@ leaves the device only inside a backup or a large-print list that you choose to 
 
 ## Letting someone know
 
-In Settings you can choose **Someone to tell** — a daughter, a neighbour, a carer.
-It is chosen through iOS's own contact picker, which shows Medibee only the one
-contact you pick and gives it no access to the rest of your contacts; Medibee keeps
-that person's name and phone number, on your device and in a backup you save, and
-nothing else about them.
+In Settings you can choose **Someone to tell** — one or two people: a daughter, a
+neighbour, a carer. Each is chosen through iOS's own contact picker, which shows
+Medibee only the contact you pick and gives it no access to the rest of your
+contacts. Medibee keeps each person's name and phone number, on your device and in a
+backup you save, and nothing else about them. The first person's name and number are
+also printed on the large-print list, as the person to call in an emergency.
 
-Once every dose of the day has been taken, Today offers a button that writes that
-person a text: "I have taken all my medicines for today." It opens in Apple's own
-Messages, where you can change it, and it is sent only if you press Send. The text
-names no medicine, and Medibee sends nothing itself — there is no server for it to
-send from. Remove the person in Settings and the button goes with them.
+When the day's doses are done, Today offers a button that writes a text to everyone
+you chose: for example, "I have taken all my medicines for today." If you take your
+doses by compartment, it is offered after each compartment too. Unless you turn it
+off in Settings, the text also says how many of the day's doses you have taken. It
+opens in Apple's own Messages, where you can change it, and it is sent only if you
+press Send. The text names no medicine, and Medibee sends nothing itself — there is
+no server for it to send from. Remove the people in Settings and the button goes with
+them.
 
 ## Your day
 
@@ -137,6 +142,13 @@ The report is written on your device, from data that was already there. Nothing
 about it is sent anywhere. It leaves your device only if you then choose to
 share, print or save it, in exactly the same way as the export below.
 
+## The large-print list
+
+**Make a large-print list** builds a page of what you take, for the fridge door, a
+carer or a paramedic. If you have entered them, your name, date of birth and
+allergies are at the top, with the first person you chose under Someone to tell. It
+is made on your device and leaves it only if you share or print it.
+
 ## Exporting a copy
 
 Settings has an **Export my medications and history** button. It writes two
@@ -145,12 +157,13 @@ them to the standard iOS share sheet, so you can save them to Files, print them,
 or send them to a doctor or pharmacist.
 
 Settings also has **Save a backup**, which writes everything Medibee holds into a
-single file and hands it to the same share sheet, and **Restore from a backup**,
+single file — your name, date of birth, allergies and the people you chose to tell
+among it — and hands it to the same share sheet, and **Restore from a backup**,
 which reads such a file back in. A backup is built on your device from data that
 was already there, and it goes only where you send it.
 
 Sharing a report, an export or a backup — or the Fill the box page, the large-print
-list of your medications, or the text to the person you chose to tell — is the only
+list of your medications, or the text to the people you chose to tell — is the only
 way your Medibee data leaves the device, and it happens only when you tap one of
 those buttons and choose somewhere to send it. Medibee does not upload the files, does not keep a copy anywhere but your
 device, and has no idea where you sent them. Once a file is in another app, or

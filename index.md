@@ -45,7 +45,8 @@ Check **Settings** in Medibee for how far ahead reminders are scheduled.
 Your device’s notification settings also affect when you see and hear alerts.
 
 A reminder can be answered without opening the app: press and hold the
-notification to mark the dose taken, or to be reminded again in ten minutes.
+notification to mark the dose taken, or to be reminded again in ten minutes, or
+after the time you choose in **Settings**.
 
 ### Log a dose
 
@@ -87,8 +88,8 @@ Today, on your list and in the pill box. **Remove photo** takes it off again.
 
 ### Fill a weekly pill box
 
-Tap **Fill the box** on **Today** or on **Medications**. Medibee lists the next seven
-days, each with its **Morning**, **Midday**, **Evening** and **Bedtime** compartments,
+Tap **Fill the box** on **Today** or on **Medications**. Medibee lists the next 7 or
+14 days, each with its **Morning**, **Midday**, **Evening** and **Bedtime** compartments,
 and what goes in each and how much — including a dose that steps down over the
 weeks, or a different amount on some days. **Print or share** makes a page of it.
 
@@ -156,17 +157,24 @@ its own amount.
 ### Let someone know
 
 In **Settings**, under **Someone to tell**, tap **Choose from Contacts** and pick
-a person with a phone number. Once every dose of the day has been taken, **Today**
-shows **Tell … today's doses are taken**. Tap it and Messages opens with the text
-"I have taken all my medicines for today", ready for you to change or send. Nothing
-is sent until you press **Send**. **Remove** in Settings forgets the person.
+a person with a phone number. **Add a second person** if two people would like to
+know: the same text goes to both. When the day's doses are done, **Today**
+shows **Tell … today's doses are taken**. Tap it and Messages opens with a text such
+as "I have taken all my medicines for today", ready for you to change or send. If you
+take your doses by compartment, Today offers this after each compartment too, as
+**Tell … how today is going**. Nothing is sent until you press **Send**.
+
+The text also says how many of the day's doses you have taken. To leave that out,
+turn off **Add how many doses were taken**. **Remove** in Settings forgets the person.
 
 ### Print a large-print list
 
 On **Medications**, tap **Make a large-print list**. Medibee makes a page of what
 you take — each medicine with its photo, how much, when, what it is for and who
 prescribed it — in large print, for the fridge door, a carer or a paramedic.
-**Share** prints or sends it. It is free.
+If you have entered them in **Settings**, your name, date of birth and allergies are at
+the top, with the first person you chose under **Someone to tell**, as the one to call
+in an emergency. **Share** prints or sends it. It is free.
 
 ### Bring your medicines in from Health
 
@@ -176,7 +184,7 @@ prescribed it — in large print, for the fridge door, a carer or a paramedic.
    pick them from the list Medibee shows you.
 4. Tap **Next**. Medibee estimates times and amounts from recorded doses.
    Enter missing details and check each active schedule against your instructions.
-5. Confirm each schedule, then tap **Import** to save the list and up to a year of
+5. Confirm each schedule, then tap the **Import** button to save the list and up to a year of
    dose history. Cancelling before this step leaves your list unchanged.
 
 You can also start from **Import from Apple Health** on the welcome screen.
@@ -266,9 +274,11 @@ with it.
 
 ### Where is my data?
 
-On your iPhone, in the app's own database. Nothing about you or your medicines is
-sent to us or to anyone else. The only thing Medibee ever asks the internet for is
-the price of **Medibee, in full**, from Apple's App Store. The
+On your iPhone, in the app's own storage. Nothing about you or your medicines is
+sent to us, and it goes to someone else only when you send it. Medibee uses the
+internet only to talk to Apple's App Store: to ask the price of **Medibee, in full** and
+whether you have bought it, and, if you tap Vialog at the end of Settings on iPhone, to
+show that app's page. The
 [privacy policy]({{ '/privacy' | relative_url }}) has the whole story.
 
 ### How do I restore my purchase?
